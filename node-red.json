@@ -1,0 +1,1464 @@
+[
+    {
+        "id": "09c4122ed4e9388b",
+        "type": "tab",
+        "label": "流程2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "df513bbf143ee950",
+        "type": "ui_group",
+        "name": "訂製目標",
+        "tab": "79c8fb0e2a74abd0",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "b27fb6eade61516a",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.MQTTGO.io",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ebac38557d72e71e",
+        "type": "ui_group",
+        "name": "重量偵測",
+        "tab": "79c8fb0e2a74abd0",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c0a28e194f93fad3",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "water_log",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "47b854d2de7a5f7e",
+        "type": "ui_group",
+        "name": "喝水紀錄表",
+        "tab": "bba5013e0cfaa8a9",
+        "order": 3,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "8ae7130fe5a9c764",
+        "type": "ui_group",
+        "name": "裝水紀錄表",
+        "tab": "e878b574eaa540e4",
+        "order": 3,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f5135e7361a88cf3",
+        "type": "ui_group",
+        "name": "總天數每小時喝水量",
+        "tab": "bba5013e0cfaa8a9",
+        "order": 1,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f9beaf1214a7a155",
+        "type": "ui_group",
+        "name": "每天總喝水量",
+        "tab": "bba5013e0cfaa8a9",
+        "order": 4,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "4730db801a38c1b4",
+        "type": "ui_group",
+        "name": "個人化喝水紀錄表",
+        "tab": "79c8fb0e2a74abd0",
+        "order": 4,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "0ac368106f6b76d3",
+        "type": "ui_group",
+        "name": "當天每小時喝水量",
+        "tab": "bba5013e0cfaa8a9",
+        "order": 2,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "03e2bdb0f2e761c6",
+        "type": "ui_group",
+        "name": "每天總裝水量",
+        "tab": "e878b574eaa540e4",
+        "order": 4,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "1d2d8016c7bac06e",
+        "type": "ui_group",
+        "name": "總天數每小時裝水量",
+        "tab": "e878b574eaa540e4",
+        "order": 1,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "38499bc2c59c5979",
+        "type": "ui_group",
+        "name": "當天每小時裝水量",
+        "tab": "e878b574eaa540e4",
+        "order": 2,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "065939523f0890b6",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.mqttgo.io",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "79c8fb0e2a74abd0",
+        "type": "ui_tab",
+        "name": "Project",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "bba5013e0cfaa8a9",
+        "type": "ui_tab",
+        "name": "DrinkWater",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "e878b574eaa540e4",
+        "type": "ui_tab",
+        "name": "FillWater",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "2c8d7b3a9880cd25",
+        "type": "discord-token",
+        "name": "123"
+    },
+    {
+        "id": "2b84305094d17597",
+        "type": "ui_form",
+        "z": "09c4122ed4e9388b",
+        "name": "設定喝水目標",
+        "label": "",
+        "group": "df513bbf143ee950",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "設定喝水目標",
+                "value": "target",
+                "type": "number",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "target": ""
+        },
+        "payload": "",
+        "submit": "submit",
+        "cancel": "cancel",
+        "topic": "",
+        "topicType": "str",
+        "splitLayout": false,
+        "className": "",
+        "x": 100,
+        "y": 160,
+        "wires": [
+            [
+                "c062a1bbd50ae08b"
+            ]
+        ]
+    },
+    {
+        "id": "20a21ab04d1bd85d",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "更新總喝水量",
+        "func": "// 獲取整個數據陣列\nlet data = msg.payload;\n\n// 獲取今天的日期\nlet today = new Date().toISOString().split('T')[0]; // 格式化為 YYYY-MM-DD\n\n// 找到符合今天日期的資料\nlet todayEntry = data.find(entry => entry.date === today);\n\nif (todayEntry) {\n    let totalDrunk = todayEntry.intake;\n    let target = todayEntry.target || 2000; // 默認目標值為 2000\n    let progress = Math.min((totalDrunk / target) * 100, 100); // 計算進度百分比\n\n    // 組合輸出的單筆資料\n    msg.payload = {\n        date: todayEntry.date,  // 今天的日期\n        totalDrunk: Math.floor(totalDrunk * 100) / 100.0,  // 總喝水量\n        target: target,  // 目標量\n        progress: progress  // 百分比進度\n    };\n} else {\n    // 如果沒有今天的資料，設置為默認值\n    msg.payload = {\n        date: today,\n        totalDrunk: 0,\n        target: 2000,\n        progress: 0\n    };\n}\n\nlet maxTarget = Math.max(...data.map(entry => entry.target || 2000)); \nmsg.ui_control = { min: 0, max: maxTarget };\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1120,
+        "y": 460,
+        "wires": [
+            [
+                "882d56b20fd2abe1"
+            ]
+        ]
+    },
+    {
+        "id": "d33a840fe4b01a77",
+        "type": "ui_gauge",
+        "z": "09c4122ed4e9388b",
+        "name": "喝水量",
+        "group": "df513bbf143ee950",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "wave",
+        "title": "",
+        "label": "ml",
+        "format": "{{msg.payload.totalDrunk.toFixed(2)}}",
+        "min": 0,
+        "max": "10000",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "3000",
+        "seg2": "6000",
+        "diff": false,
+        "className": "",
+        "x": 1450,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "1a75a7924f9edd34",
+        "type": "ui_text",
+        "z": "09c4122ed4e9388b",
+        "group": "df513bbf143ee950",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "目標",
+        "label": "目標",
+        "format": "{{payload.totalDrunk}} ml / {{payload.target}} ml ({{payload.progress | number:1}}%)",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1450,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "8d997be913e29fc2",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "提醒訊息格式化",
+        "func": "// 獲取整個數據陣列\nlet data = msg.payload;\n\n\n// 配置參數\nconst perDrink = msg.avg; // 每次建議飲水量\nconst startTime = new Date(); // 開始提醒時間\nconst endTime = \"14:50\"; // 結束提醒時間\n\n// 初始化台灣時間工具函數\nfunction toTaiwanTime(date) {\n    return new Date(date.toLocaleString(\"en-US\", { timeZone: \"Asia/Taipei\" }));\n}\n\n// 獲取今天的日期（以英國時間為基準）\nlet today = new Date();\ntoday = today.toISOString().split('T')[0]; // 英國時間的日期\n// node.warn(today);\n// 計算提醒時間區間\nconst startTimeObj = startTime;\nconst endTimeObj = new Date(`${today}T${endTime}:00Z`); // 結束時間視為 UTC 時間\n// node.warn(endTimeObj);\nlet totalHours = (endTimeObj.getTime() - startTimeObj.getTime()) / 1000 / 60 / 60; // 總時數\n// node.warn(totalHours);\nif (totalHours < 0){\n    totalHours += 24;\n}\n// 找到今天的數據（根據英國時間的日期）\nlet todayEntry = data.find(entry => entry.date === today);\nmsg.channel = '1250732564042485792'; // 替換為您的頻道 ID\n\nconst drinkTimes = [];\n\nif (todayEntry) {\n    let totalDrunk = todayEntry.intake || 0; // 已喝水量\n    let target = todayEntry.target || 2000; // 默認目標值為 2000 ml\n    const totalDrinks = Math.ceil(target / perDrink); // 總共需要喝的次數\n    const interval = totalHours / totalDrinks; // 每次提醒的時間間隔（小時）\n\n    // 計算每次提醒的時間點\n    let currentTime = startTimeObj;\n    \n    if (totalHours >= 0) {\n        for (let i = 0; i < totalDrinks; i++) {\n            currentTime = new Date(currentTime.getTime() + interval * 60 * 60 * 1000); // 每次增加 interval 小時\n            const taiwanTime = toTaiwanTime(currentTime); // 將時間轉為台灣時間\n            drinkTimes.push(taiwanTime.toLocaleTimeString([], { hour: '2-digit', hour12: false, minute: '2-digit' }));\n        }\n    }\n\n    msg.message = drinkTimes;\n\n    // 確定下一次的提醒時間\n    const now = new Date();\n    const taiwanNow = toTaiwanTime(now); // 當前時間轉為台灣時間\n    const nextReminder = drinkTimes[0];\n\n    if (totalDrunk < target) {\n        // 未達標，生成提醒訊息\n        const remaining = target - totalDrunk;\n        const nextDrink = Math.min(perDrink, remaining); // 下一次需要喝的量\n        msg.payload =\n            `目前總共喝 ${totalDrunk} ml 水，還需要喝 ${remaining} ml 才能達標！下一次提醒時間為 ${nextReminder}，建議喝 ${nextDrink} ml 水。`;\n        msg.topic = \"飲水提醒\";\n        flow.set('message', 'reminder');\n        flow.set('nextReminder', nextReminder); // 記錄下一次提醒時間\n        return msg;\n    } else {\n        // 已達標，無需提醒\n        msg.payload = `恭喜！今天已達成飲水目標 ${target} ml！`;\n        msg.topic = \"飲水完成\";\n        flow.set('message', 'finish');\n        return msg;\n    }\n} else {\n    // 如果今天的數據不存在，生成默認提醒\n    msg.payload = `今天還沒有記錄飲水數據，請記得喝水！`;\n    msg.topic = \"飲水提醒\";\n    flow.set('message', 'no');\n    return msg;\n}\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1260,
+        "y": 560,
+        "wires": [
+            [
+                "61dbab297910b204",
+                "55da3acc72881962",
+                "02b00cbdb6c40e5c"
+            ]
+        ]
+    },
+    {
+        "id": "61dbab297910b204",
+        "type": "ui_toast",
+        "z": "09c4122ed4e9388b",
+        "position": "top right",
+        "displayTime": "5",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "提醒訊息",
+        "x": 1440,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "d3399fedaa8e4e4c",
+        "type": "mqtt in",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "topic": "esp32/weight",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "b27fb6eade61516a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 90,
+        "y": 40,
+        "wires": [
+            [
+                "9a69f10654f0bcfe"
+            ]
+        ]
+    },
+    {
+        "id": "fdf9784fce30a98a",
+        "type": "mqtt in",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "topic": "esp32/drink_log",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "b27fb6eade61516a",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 100,
+        "y": 100,
+        "wires": [
+            [
+                "e128d2fbdfa9fe6e"
+            ]
+        ]
+    },
+    {
+        "id": "73be98b05e0a5cf5",
+        "type": "ui_chart",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "group": "ebac38557d72e71e",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "偵測重量",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 420,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9a69f10654f0bcfe",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "判別字串",
+        "func": "// 确保接收到的 msg.payload 是 JSON 字符串\nif (typeof msg.payload === \"string\") {\n    try {\n        // 将字符串解析为 JSON 对象\n        const data = JSON.parse(msg.payload);\n        // 提取 weight 值\n        msg.payload = data.weight;\n        return msg;\n    } catch (err) {\n        // 如果解析失败，返回错误信息\n        node.error(\"Invalid JSON format\", msg);\n        return null;\n    }\n} else if (typeof msg.payload === \"object\" && msg.payload.weight !== undefined) {\n    // 如果 msg.payload 已经是对象，直接提取 weight\n    msg.payload = msg.payload.weight;\n    return msg;\n} else {\n    // 未识别的数据格式\n    node.error(\"Unexpected payload format\", msg);\n    return null;\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 260,
+        "y": 40,
+        "wires": [
+            [
+                "73be98b05e0a5cf5"
+            ]
+        ]
+    },
+    {
+        "id": "e128d2fbdfa9fe6e",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "判別字串",
+        "func": "// 如果 payload 是字符串\nif (typeof msg.payload === \"string\") {\n    try {\n        // 替换单引号为双引号\n        let jsonString = msg.payload.replace(/'/g, '\"');\n        // 尝试解析为 JSON 对象\n        msg.payload = JSON.parse(jsonString);\n    } catch (err) {\n        node.error(\"Payload is not valid JSON: \" + err.message, msg);\n        return null;\n    }\n}\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 100,
+        "wires": [
+            [
+                "31f6568934115499"
+            ]
+        ]
+    },
+    {
+        "id": "0c543a036525cdbe",
+        "type": "mysql",
+        "z": "09c4122ed4e9388b",
+        "mydb": "c0a28e194f93fad3",
+        "name": "water",
+        "x": 650,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "31f6568934115499",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "新增資料庫water",
+        "func": "const data = msg.payload;\n// node.warn(data);\nmsg.topic = `INSERT INTO water_log (kind, timestamp, capacity) VALUES (:record, :time, :amount) `;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 100,
+        "wires": [
+            [
+                "0c543a036525cdbe"
+            ]
+        ]
+    },
+    {
+        "id": "abcdff1f279e29e9",
+        "type": "mysql",
+        "z": "09c4122ed4e9388b",
+        "mydb": "c0a28e194f93fad3",
+        "name": "water",
+        "x": 430,
+        "y": 220,
+        "wires": [
+            [
+                "59a69952def5f554"
+            ]
+        ]
+    },
+    {
+        "id": "71ec0a6ddfca4742",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "查詢資料庫",
+        "func": "msg.topic = \"SELECT * FROM water_log\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 220,
+        "wires": [
+            [
+                "abcdff1f279e29e9"
+            ]
+        ]
+    },
+    {
+        "id": "9b275b268a8f875f",
+        "type": "inject",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 220,
+        "wires": [
+            [
+                "71ec0a6ddfca4742",
+                "6943cce6300e833e"
+            ]
+        ]
+    },
+    {
+        "id": "59a69952def5f554",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "單位換算",
+        "func": "let waterData = msg.payload; // 多筆資料陣列\n\n\nlet processedData = waterData.map(water => {\n    return {\n        time: water.timestamp,\n        capacity: Math.floor(water.capacity * 1000),\n        kind: water.kind,\n        source: \"water_log\"\n    };\n});\n\n\n// 將處理後的結果放回 payload\nmsg.payload = processedData;\nmsg.topic = \"water_log\";\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 220,
+        "wires": [
+            [
+                "f2632b0f191b50a0",
+                "fad584775362a2e6"
+            ]
+        ]
+    },
+    {
+        "id": "a53f5e7d539f34b9",
+        "type": "switch",
+        "z": "09c4122ed4e9388b",
+        "name": "判斷",
+        "property": "payload.kind",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "0",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1130,
+        "y": 220,
+        "wires": [
+            [
+                "4d339ef79a19ee4b"
+            ],
+            [
+                "5b3b5eb43b4e4723"
+            ]
+        ]
+    },
+    {
+        "id": "f2632b0f191b50a0",
+        "type": "split",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "splt": "1",
+        "spltType": "len",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "property": "payload",
+        "x": 750,
+        "y": 220,
+        "wires": [
+            [
+                "54e89fc96052efd4"
+            ]
+        ]
+    },
+    {
+        "id": "cb62ebe8fb3272c7",
+        "type": "ui_template",
+        "z": "09c4122ed4e9388b",
+        "group": "47b854d2de7a5f7e",
+        "name": "喝水紀錄表",
+        "order": 2,
+        "width": "8",
+        "height": "5",
+        "format": "<table border=\"1\" style=\"width:100%; text-align:left;\">\n    <thead>\n        <tr>\n            <th>Time</th>\n            <th>Capacity (ml)</th>\n            <th>Kind</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr ng-repeat=\"log in msg.payload\">\n            <td>{{log.time}}</td>\n            <td>{{log.capacity}}</td>\n            <td>{{log.kind}}</td>\n        </tr>\n    </tbody>\n</table>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1430,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4d339ef79a19ee4b",
+        "type": "join",
+        "z": "09c4122ed4e9388b",
+        "name": "喝水",
+        "mode": "custom",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": true,
+        "accumulate": false,
+        "timeout": "1",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 1270,
+        "y": 140,
+        "wires": [
+            [
+                "cb62ebe8fb3272c7",
+                "65d41955b250f30c",
+                "f71e4ec78e8515e6",
+                "225526ffade177c9"
+            ]
+        ]
+    },
+    {
+        "id": "54e89fc96052efd4",
+        "type": "moment",
+        "z": "09c4122ed4e9388b",
+        "name": "時間格式化",
+        "topic": "",
+        "input": "payload.time",
+        "inputType": "msg",
+        "inTz": "Asia/Taipei",
+        "adjAmount": 0,
+        "adjType": "days",
+        "adjDir": "add",
+        "format": "YYYY-MM-DD HH:mm:ss",
+        "locale": "zh-TW",
+        "output": "payload.time",
+        "outputType": "msg",
+        "outTz": "Asia/Taipei",
+        "x": 910,
+        "y": 220,
+        "wires": [
+            [
+                "a53f5e7d539f34b9"
+            ]
+        ]
+    },
+    {
+        "id": "5b3b5eb43b4e4723",
+        "type": "join",
+        "z": "09c4122ed4e9388b",
+        "name": "裝水",
+        "mode": "custom",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": true,
+        "accumulate": false,
+        "timeout": "1",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 1270,
+        "y": 300,
+        "wires": [
+            [
+                "fb31797e38f47f69",
+                "01351254e5303a91",
+                "88bdf4eb65a71f10",
+                "34d4aa0e3f239510"
+            ]
+        ]
+    },
+    {
+        "id": "fb31797e38f47f69",
+        "type": "ui_template",
+        "z": "09c4122ed4e9388b",
+        "group": "8ae7130fe5a9c764",
+        "name": "裝水紀錄表",
+        "order": 1,
+        "width": "8",
+        "height": "5",
+        "format": "<table border=\"1\" style=\"width:100%; text-align:left;\">\n    <thead>\n        <tr>\n            <th>Time</th>\n            <th>Capacity (ml)</th>\n            <th>kind</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr ng-repeat=\"log in msg.payload\">\n            <td>{{log.time}}</td>\n            <td>{{log.capacity}}</td>\n            <td>{{log.kind}}</td>\n        </tr>\n    </tbody>\n</table>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1430,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cc65c3d9231f01aa",
+        "type": "ui_chart",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "group": "f5135e7361a88cf3",
+        "order": 1,
+        "width": "8",
+        "height": "5",
+        "label": "總天數每小時喝水量",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "604800",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1640,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "65d41955b250f30c",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "計算喝水量",
+        "func": "let records = msg.payload; // 假設 msg.payload 是一個陣列\n\n// 取得今天的日期並且計算過去七天的日期\nlet targetDates = [];\nfor (let i = 0; i < 7; i++) {\n    let date = new Date();\n    date.setDate(date.getDate() - i); // 設定為今天往前推 i 天\n    targetDates.push(date.toISOString().split(\"T\")[0]); // 只取得日期部分 (YYYY-MM-DD)\n}\n\n// 用來儲存每一天的總容量\nlet dailyTotals = targetDates.map(() => 0); // 初始化一個陣列，包含七個 0\n\n// 遍歷每筆紀錄並計算每一天的總容量\nrecords.forEach(record => {\n    // 取得紀錄的日期部分 (YYYY-MM-DD)\n    let recordDate = record.time.split(\" \")[0];\n    \n    // 找到對應的日期並加總容量\n    let dateIndex = targetDates.indexOf(recordDate);\n    if (dateIndex !== -1) {\n        dailyTotals[dateIndex] += record.capacity;\n    }\n});\n\n// 將日期和總容量組合成一個新的陣列\nlet result = targetDates.map((date, index) => {\n    return {\n        \"date\": date,  // 日期\n        \"totalCapacity\": dailyTotals[index]  // 該日期的總容量\n    };\n});\n\n// 準備輸出結果\nmsg.payload = result;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1430,
+        "y": 120,
+        "wires": [
+            [
+                "123623302b9ce6ea"
+            ]
+        ]
+    },
+    {
+        "id": "123623302b9ce6ea",
+        "type": "ui_template",
+        "z": "09c4122ed4e9388b",
+        "group": "f9beaf1214a7a155",
+        "name": "每天總喝水量",
+        "order": 1,
+        "width": "8",
+        "height": "5",
+        "format": "<table border=\"1\" style=\"width:100%; text-align:left;\">\n    <thead>\n        <tr>\n            <th>Time</th>\n            <th>Daily_Capacity (ml)</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr ng-repeat=\"log in msg.payload\">\n            <td>{{log.date}}</td>\n            <td>{{log.totalCapacity}}</td>\n        </tr>\n    </tbody>\n</table>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1620,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c062a1bbd50ae08b",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "新增資料庫target",
+        "func": "let target = (msg.payload.target || 2000);\n// let target = flow.get('waterTarget');\nlet date = new Date();  // 獲取當前時間的日期部分\ndate.setHours(0, 0, 0, 0);  // 將時間部分設置為 00:00:00.000\n\nmsg.topic = `\n    INSERT INTO target (target, date) \n    VALUES (:target, :date) \n    ON DUPLICATE KEY UPDATE target = :target;\n`;\nmsg.payload = { target: target, date: date };  // 將 target 和 date 作為參數傳遞\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 160,
+        "wires": [
+            [
+                "d8c1f7887bf25957"
+            ]
+        ]
+    },
+    {
+        "id": "d8c1f7887bf25957",
+        "type": "mysql",
+        "z": "09c4122ed4e9388b",
+        "mydb": "c0a28e194f93fad3",
+        "name": "target",
+        "x": 510,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6943cce6300e833e",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "查詢資料庫",
+        "func": "msg.topic = \"SELECT * FROM target\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 560,
+        "wires": [
+            [
+                "8674d5d4f7352313"
+            ]
+        ]
+    },
+    {
+        "id": "8674d5d4f7352313",
+        "type": "mysql",
+        "z": "09c4122ed4e9388b",
+        "mydb": "c0a28e194f93fad3",
+        "name": "target",
+        "x": 430,
+        "y": 560,
+        "wires": [
+            [
+                "42a5027263dd27b1"
+            ]
+        ]
+    },
+    {
+        "id": "42a5027263dd27b1",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "資料格式化",
+        "func": "let records = msg.payload; // 假設 msg.payload 是一個陣列\nmsg.topic = \"target\";\n\n// 取得今天的日期並且計算過去七天的日期\nlet targetDates = [];\nlet targetCapacity = [];\nfor (let i = 0; i < 7; i++) {\n    let date = new Date();\n    date.setDate(date.getDate() - i); // 設定為今天往前推 i 天\n    targetDates.push(date.toISOString().split(\"T\")[0]); // 只取得日期部分 (YYYY-MM-DD)\n}\n\n// 用來儲存每一天的總容量\nlet dailyTotals = targetDates.map(() => 0); // 初始化一個陣列，包含七個 0\n\n// 遍歷每筆紀錄並計算每一天的總容量\nrecords.forEach(record => {\n    // 確認 record.time 存在且是字符串\n    if (record.time && typeof record.time === 'string') {\n        // 取得紀錄的日期部分 (YYYY-MM-DD)\n        let recordDate = record.time.split(\" \")[0];\n        \n        // 找到對應的日期並加總容量\n        let dateIndex = targetDates.indexOf(recordDate);\n        if (dateIndex !== -1) {\n            dailyTotals[dateIndex] += record.capacity;\n        }\n    } else {\n        // 若 record.time 不存在，跳過該紀錄或進行其他處理\n        console.warn(\"紀錄中缺少有效的時間欄位: \", record);\n    }\n});\n\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 560,
+        "wires": [
+            [
+                "fad584775362a2e6"
+            ]
+        ]
+    },
+    {
+        "id": "fad584775362a2e6",
+        "type": "join",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "mode": "custom",
+        "build": "object",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": true,
+        "accumulate": false,
+        "timeout": "",
+        "count": 2,
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "num",
+        "reduceFixup": "",
+        "x": 750,
+        "y": 560,
+        "wires": [
+            [
+                "829299e4d1be9102"
+            ]
+        ]
+    },
+    {
+        "id": "829299e4d1be9102",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "七天喝水量",
+        "func": "const defaultTarget = 2000; // 默認目標值\n\n// 獲取輸入數據\nconst waterLog = msg.payload.water_log || [];\nconst targets = msg.payload.target || [];\n\n// 初始化日期工具函數\nfunction formatDate(date) {\n    // 將時間轉換為台灣時間，並返回 YYYY-MM-DD 格式\n    const taiwanDate = new Date(date.toLocaleString('en-US', { timeZone: 'Asia/Taipei' }));\n    return taiwanDate.toISOString().split(\"T\")[0]; // 返回 YYYY-MM-DD 格式\n}\n\n// 生成過去 7 天的日期陣列\nlet today = new Date();\nlet pastWeek = [];\nfor (let i = 0; i < 7; i++) {\n    let date = new Date(today);\n    date.setDate(today.getDate() - i);\n    pastWeek.push(formatDate(date));\n}\n\n\n// 將目標轉換為日期索引\nlet targetMap = {};\ntargets.forEach(target => {\n    // 將日期轉換為 Date 對象，並往前推一天\n    let date = new Date(target.date);\n    date.setDate(date.getDate() + 1); // 減去一天\n    let targetDate = formatDate(date); // 格式化為 YYYY-MM-DD\n    targetMap[targetDate] = target.target;\n    \n});\n\n// 計算每天的喝水總量\n// 根據 kind 區分喝水 (1) 和裝水 (0)，計算每日喝水量\nlet dailyIntake = {};\nlet count = 0;\nlet avg_water = 0;\nwaterLog.forEach(log => {\n    let logDate = formatDate(new Date(log.time));\n    if (log.kind === 1) { // 僅計算 kind 為 1 (喝水) 的記錄\n        if (!dailyIntake[logDate]) {\n            dailyIntake[logDate] = 0;\n        }\n        dailyIntake[logDate] += log.capacity;\n        count++;\n        avg_water += log.capacity;\n        \n    }\n});\navg_water = Math.floor(avg_water / count);\nmsg.avg = avg_water;\n// 整理結果\nlet results = pastWeek.map(date => {\n    return {\n        date: date,\n        intake: Math.floor(dailyIntake[date] || 0),\n        target: targetMap[date] || defaultTarget\n    };\n});\n\n// 將結果存入 payload\nmsg.payload = results;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 910,
+        "y": 560,
+        "wires": [
+            [
+                "7c6219d9bab7d06c",
+                "20a21ab04d1bd85d",
+                "29245936d3421fa9"
+            ]
+        ]
+    },
+    {
+        "id": "7c6219d9bab7d06c",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "是否達成目標",
+        "func": "let data = msg.payload;\n\n// 計算達成目標的次數\nlet achievedCount = 0;\nlet totalCount = data.length;\n// 初始化日期工具函數\nfunction formatDate(date) {\n    return date.toISOString().split(\"T\")[0]; // 返回 YYYY-MM-DD 格式\n}\n\n// 生成過去 7 天的日期陣列\nlet today = new Date();\nlet enddate = formatDate(today)\n\n\nlet date = new Date(enddate);\ndate.setDate(date.getDate() - 6);\nlet startdate = formatDate(date);\n\n\n// 遍歷每筆數據進行判斷並計算達成目標的次數\nlet results = data.map(entry => {\n    if (entry.intake >= entry.target) {\n        achievedCount++; // 達成目標，增加達成次數\n        return { ...entry, achieved: true }; // 添加 achieved: true\n    } else {\n        return { ...entry, achieved: false }; // 添加 achieved: false\n    }\n});\n\n\n// 添加達成比率到 msg.payload\nmsg.payload = {\n    results: results, // 包含每筆數據的結果\n    startdate: startdate,\n    enddate: enddate,\n    achievedCount: achievedCount\n};\n\n// msg.payload = results;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1120,
+        "y": 660,
+        "wires": [
+            [
+                "b95ca51ec7bb1d7a"
+            ]
+        ]
+    },
+    {
+        "id": "b95ca51ec7bb1d7a",
+        "type": "ui_template",
+        "z": "09c4122ed4e9388b",
+        "group": "4730db801a38c1b4",
+        "name": "個人化喝水紀錄表",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "format": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Weekly Water Tracker</title>\n    <style>\n        body {\n            font-family: Arial, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f4f8fb;\n        }\n\n        .container {\n            max-width: 800px;\n            margin: 20px auto;\n            padding: 20px;\n            border-radius: 10px;\n            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);\n        }\n\n        .header {\n            text-align: center;\n            margin-bottom: 20px;\n        }\n\n        .header h1 {\n            font-size: 24px;\n            margin: 0;\n            color: #333;\n        }\n\n        .header p {\n            color: #777;\n        }\n\n        .day-card {\n            display: flex;\n            align-items: center;\n            justify-content: space-between;\n            padding: 15px;\n            margin-bottom: 10px;\n            border-radius: 8px;\n            border: 1px solid #e0eaf1;\n        }\n\n        .day-card .date {\n            font-weight: bold;\n            font-size: 16px;\n            color: #333;\n        }\n\n        .day-card .details {\n            flex-grow: 1;\n            margin-left: 15px;\n        }\n\n        .details p {\n            margin: 5px 0;\n        }\n\n        .status {\n            font-weight: bold;\n            font-size: 14px;\n            padding: 5px 10px;\n            border-radius: 5px;\n        }\n\n        .status.complete {\n            background: #d4edda;\n            color: #155724;\n        }\n\n        .status.incomplete {\n            background: #f8d7da;\n            color: #721c24;\n        }\n    </style>\n</head>\n\n<body>\n    <div class=\"container\">\n        <div class=\"header\">\n            <h1>喝水紀錄表</h1>\n            <h3>{{msg.payload.startdate}}~{{msg.payload.enddate}}</h3>\n            <h3>達成次數{{msg.payload.achievedCount}}/7</h3>\n        </div>\n\n        <!-- Loop through each log entry -->\n        <div ng-repeat=\"log in msg.payload.results\">\n            <div class=\"day-card\">\n                <div class=\"date\">{{ log.date }}</div>\n                <div class=\"details\">\n                    <p>目標: {{ log.target }}ml</p>\n                    <p>總量: {{ log.intake }}ml</p>\n                </div>\n                <div class=\"status\" ng-class=\"{'complete': log.intake >= log.target, 'incomplete': log.intake < log.target}\">\n                    {{ log.intake >= log.target ? '達成' : '未達成' }}\n                </div>    \n            </div>\n        </div>\n    </div>\n</body>\n\n</html>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1310,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f71e4ec78e8515e6",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "輸出格式化",
+        "func": "let data = msg.payload;\n// node.warn(data);\n\n// 創建一個數組，代表一天的每小時總水攝取量（初始化為 0）\nlet hourlyIntake = Array(24).fill(0);\n\n// 遍歷資料，將每條資料的 `capacity` 根據時間加總到對應的小時\ndata.forEach(entry => {\n    // 解析時間，取得小時數（0-23）\n    let hour = new Date(entry.time).getHours();\n    \n    // 將該小時的攝取量加總\n    hourlyIntake[hour] += entry.capacity;\n});\n\n// 格式化為 chart 節點可以理解的格式\nmsg.payload = [{\n    \"series\": [\"喝水量\"],\n    \"labels\": Array.from({ length: 24 }, (_, i) => `${i}:00`), // 小時標籤 0:00, 1:00, 2:00, ...\n    \"data\": [hourlyIntake]\n}];\n\n\n// 返回 msg\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1430,
+        "y": 160,
+        "wires": [
+            [
+                "cc65c3d9231f01aa"
+            ]
+        ]
+    },
+    {
+        "id": "225526ffade177c9",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "輸出格式化",
+        "func": "let data = msg.payload;\n\n// 取得今天的日期，並將時間部分設為 00:00:00，這樣比較起來更簡單\nlet today = new Date();\ntoday.setHours(0, 0, 0, 0); // 設置為當天的零點時間\nlet endOfDay = new Date(today); // 記錄當天的結束時間\nendOfDay.setHours(23, 59, 59, 999); // 設置為當天的 23:59:59\n\n// 篩選出當天的數據\nlet filteredData = data.filter(entry => {\n    let entryTime = new Date(entry.time);\n    return entryTime >= today && entryTime <= endOfDay; // 比較時間\n});\n\n// 創建一個數組，代表一天的每小時總水攝取量（初始化為 0）\nlet hourlyIntake = Array(24).fill(0);\n\n// 遍歷篩選後的資料，將每條資料的 `capacity` 根據時間加總到對應的小時\nfilteredData.forEach(entry => {\n    // 解析時間，取得小時數（0-23）\n    let hour = new Date(entry.time).getHours();\n    \n    // 將該小時的攝取量加總\n    hourlyIntake[hour] += entry.capacity;\n});\n\n// 格式化為 chart 節點可以理解的格式\nmsg.payload = [{\n    \"series\": [\"喝水量\"],\n    \"labels\": Array.from({ length: 24 }, (_, i) => `${i}:00`), // 小時標籤 0:00, 1:00, 2:00, ...\n    \"data\": [hourlyIntake]\n}];\n\n// 返回 msg\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1430,
+        "y": 200,
+        "wires": [
+            [
+                "95bbf417cf8b450b"
+            ]
+        ]
+    },
+    {
+        "id": "95bbf417cf8b450b",
+        "type": "ui_chart",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "group": "0ac368106f6b76d3",
+        "order": 1,
+        "width": "8",
+        "height": "5",
+        "label": "當天每小時喝水量",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "604800",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1630,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7d7b17d0fce50e5c",
+        "type": "inject",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "3600",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 640,
+        "wires": [
+            [
+                "0a764bc795c8c76e"
+            ]
+        ]
+    },
+    {
+        "id": "882d56b20fd2abe1",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "調整最大值",
+        "func": "let totalDrunk = msg.payload.totalDrunk;  // 获取总喝水量\nlet target = msg.payload.target;\nmsg.ui_control = { min: 0, max: target || 2000 };  // 設定範圍\nmsg.payload = {\n    totalDrunk: Math.floor(totalDrunk * 100) / 100.0,\n    target: target || 2000,  // 默认目标值\n    progress: Math.min((totalDrunk / (target || 2000)) * 100, 100)  // 计算百分比\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1290,
+        "y": 460,
+        "wires": [
+            [
+                "d33a840fe4b01a77",
+                "1a75a7924f9edd34"
+            ]
+        ]
+    },
+    {
+        "id": "29245936d3421fa9",
+        "type": "switch",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "property": "message",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "a",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1090,
+        "y": 560,
+        "wires": [
+            [
+                "8d997be913e29fc2"
+            ]
+        ]
+    },
+    {
+        "id": "0a764bc795c8c76e",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "控制訊息傳遞",
+        "func": "flow.set('message', 'a')\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 640,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "01351254e5303a91",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "計算裝水量",
+        "func": "let records = msg.payload; // 假設 msg.payload 是一個陣列\n\n// 取得今天的日期並且計算過去七天的日期\nlet targetDates = [];\nfor (let i = 0; i < 7; i++) {\n    let date = new Date();\n    date.setDate(date.getDate() - i); // 設定為今天往前推 i 天\n    targetDates.push(date.toISOString().split(\"T\")[0]); // 只取得日期部分 (YYYY-MM-DD)\n}\n\n// 用來儲存每一天的總容量\nlet dailyTotals = targetDates.map(() => 0); // 初始化一個陣列，包含七個 0\n\n// 遍歷每筆紀錄並計算每一天的總容量\nrecords.forEach(record => {\n    // 取得紀錄的日期部分 (YYYY-MM-DD)\n    let recordDate = record.time.split(\" \")[0];\n    \n    // 找到對應的日期並加總容量\n    let dateIndex = targetDates.indexOf(recordDate);\n    if (dateIndex !== -1) {\n        dailyTotals[dateIndex] += record.capacity;\n    }\n});\n\n// 將日期和總容量組合成一個新的陣列\nlet result = targetDates.map((date, index) => {\n    return {\n        \"date\": date,  // 日期\n        \"totalCapacity\": dailyTotals[index]  // 該日期的總容量\n    };\n});\n\n// 準備輸出結果\nmsg.payload = result;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1430,
+        "y": 280,
+        "wires": [
+            [
+                "ae97347bccfead83"
+            ]
+        ]
+    },
+    {
+        "id": "ae97347bccfead83",
+        "type": "ui_template",
+        "z": "09c4122ed4e9388b",
+        "group": "03e2bdb0f2e761c6",
+        "name": "每天總裝水量",
+        "order": 1,
+        "width": "8",
+        "height": "5",
+        "format": "<table border=\"1\" style=\"width:100%; text-align:left;\">\n    <thead>\n        <tr>\n            <th>Time</th>\n            <th>Daily_Capacity (ml)</th>\n        </tr>\n    </thead>\n    <tbody>\n        <tr ng-repeat=\"log in msg.payload\">\n            <td>{{log.date}}</td>\n            <td>{{log.totalCapacity}}</td>\n        </tr>\n    </tbody>\n</table>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1620,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c0688d42d0de06a2",
+        "type": "ui_chart",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "group": "1d2d8016c7bac06e",
+        "order": 1,
+        "width": "8",
+        "height": "5",
+        "label": "總天數每小時裝水量",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "604800",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1640,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "88bdf4eb65a71f10",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "輸出格式化",
+        "func": "let data = msg.payload;\n// node.warn(data);\n\n// 創建一個數組，代表一天的每小時總水攝取量（初始化為 0）\nlet hourlyIntake = Array(24).fill(0);\n\n// 遍歷資料，將每條資料的 `capacity` 根據時間加總到對應的小時\ndata.forEach(entry => {\n    // 解析時間，取得小時數（0-23）\n    let hour = new Date(entry.time).getHours();\n    \n    // 將該小時的攝取量加總\n    hourlyIntake[hour] += entry.capacity;\n});\n\n// 格式化為 chart 節點可以理解的格式\nmsg.payload = [{\n    \"series\": [\"裝水量\"],\n    \"labels\": Array.from({ length: 24 }, (_, i) => `${i}:00`), // 小時標籤 0:00, 1:00, 2:00, ...\n    \"data\": [hourlyIntake]\n}];\n\n\n// 返回 msg\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1430,
+        "y": 320,
+        "wires": [
+            [
+                "c0688d42d0de06a2"
+            ]
+        ]
+    },
+    {
+        "id": "34d4aa0e3f239510",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "輸出格式化",
+        "func": "let data = msg.payload;\n\n// 取得今天的日期，並將時間部分設為 00:00:00，這樣比較起來更簡單\nlet today = new Date();\ntoday.setHours(0, 0, 0, 0); // 設置為當天的零點時間\nlet endOfDay = new Date(today); // 記錄當天的結束時間\nendOfDay.setHours(23, 59, 59, 999); // 設置為當天的 23:59:59\n\n// 篩選出當天的數據\nlet filteredData = data.filter(entry => {\n    let entryTime = new Date(entry.time);\n    return entryTime >= today && entryTime <= endOfDay; // 比較時間\n});\n\n// 創建一個數組，代表一天的每小時總水攝取量（初始化為 0）\nlet hourlyIntake = Array(24).fill(0);\n\n// 遍歷篩選後的資料，將每條資料的 `capacity` 根據時間加總到對應的小時\nfilteredData.forEach(entry => {\n    // 解析時間，取得小時數（0-23）\n    let hour = new Date(entry.time).getHours();\n    \n    // 將該小時的攝取量加總\n    hourlyIntake[hour] += entry.capacity;\n});\n\n// 格式化為 chart 節點可以理解的格式\nmsg.payload = [{\n    \"series\": [\"裝水量\"],\n    \"labels\": Array.from({ length: 24 }, (_, i) => `${i}:00`), // 小時標籤 0:00, 1:00, 2:00, ...\n    \"data\": [hourlyIntake]\n}];\n\n// 返回 msg\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1430,
+        "y": 360,
+        "wires": [
+            [
+                "850a91999cd436cb"
+            ]
+        ]
+    },
+    {
+        "id": "850a91999cd436cb",
+        "type": "ui_chart",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "group": "38499bc2c59c5979",
+        "order": 1,
+        "width": "8",
+        "height": "5",
+        "label": "當天每小時裝水量",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "604800",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1630,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "95e710d6b1d9641a",
+        "type": "mqtt out",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "topic": "esp32/rev_log",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "065939523f0890b6",
+        "x": 1640,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "55da3acc72881962",
+        "type": "function",
+        "z": "09c4122ed4e9388b",
+        "name": "發送到MQTT",
+        "func": "let message = msg.message;\nmsg.payload = message;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1450,
+        "y": 560,
+        "wires": [
+            [
+                "95e710d6b1d9641a"
+            ]
+        ]
+    },
+    {
+        "id": "02b00cbdb6c40e5c",
+        "type": "discordSendMessage",
+        "z": "09c4122ed4e9388b",
+        "name": "",
+        "channel": "",
+        "token": "2c8d7b3a9880cd25",
+        "x": 1480,
+        "y": 620,
+        "wires": []
+    }
+]
